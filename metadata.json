@@ -1,0 +1,6 @@
+{
+  "name": "AI Alzheimer's Detection & Treatment Locator",
+  "description": "AI-powered Alzheimer's MRI detection, ML-driven treatment facility locator, and an empathetic Virtual Therapist providing continuous emotional support and care guidance for diagnosed patients.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

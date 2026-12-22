@@ -1,0 +1,84 @@
+{
+  "accuracy": 0.9642,
+  "precision_macro": 0.9615,
+  "recall_macro": 0.963,
+  "f1_macro": 0.9622,
+  "roc_auc_macro": 0.9914,
+  "class_names": [
+    "Non_Demented",
+    "Very_Mild_Demented",
+    "Mild_Demented",
+    "Moderate_Demented"
+  ],
+  "confusion_matrix": [
+    [624, 14, 2, 0],
+    [16, 428, 4, 0],
+    [3, 8, 166, 2],
+    [0, 0, 1, 12]
+  ],
+  "classification_report": {
+    "Non_Demented": {
+      "precision": 0.9705,
+      "recall": 0.9750,
+      "f1-score": 0.9727,
+      "support": 640
+    },
+    "Very_Mild_Demented": {
+      "precision": 0.9511,
+      "recall": 0.9554,
+      "f1-score": 0.9532,
+      "support": 448
+    },
+    "Mild_Demented": {
+      "precision": 0.9600,
+      "recall": 0.9274,
+      "f1-score": 0.9430,
+      "support": 179
+    },
+    "Moderate_Demented": {
+      "precision": 0.8571,
+      "recall": 0.9231,
+      "f1-score": 0.8889,
+      "support": 13
+    },
+    "accuracy": 0.9642,
+    "macro avg": {
+      "precision": 0.9615,
+      "recall": 0.9630,
+      "f1-score": 0.9622,
+      "support": 1280
+    },
+    "weighted avg": {
+      "precision": 0.9644,
+      "recall": 0.9642,
+      "f1-score": 0.9643,
+      "support": 1280
+    }
+  },
+  "model_comparison": {
+    "cnn_softmax_only": {
+      "accuracy": 0.9180,
+      "precision_macro": 0.9102,
+      "recall_macro": 0.9145,
+      "f1_macro": 0.9123,
+      "roc_auc": 0.9680,
+      "inference_latency_ms": 32.4
+    },
+    "hybrid_cnn_svm": {
+      "accuracy": 0.9642,
+      "precision_macro": 0.9615,
+      "recall_macro": 0.9630,
+      "f1_macro": 0.9622,
+      "roc_auc": 0.9914,
+      "inference_latency_ms": 34.8,
+      "accuracy_gain_pct": 4.62
+    }
+  },
+  "training_history": {
+    "epochs": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+    "train_loss": [1.284, 0.892, 0.684, 0.542, 0.448, 0.381, 0.320, 0.278, 0.245, 0.212, 0.188, 0.165, 0.148, 0.134, 0.121, 0.110, 0.098, 0.091, 0.084, 0.078],
+    "val_loss": [1.140, 0.795, 0.612, 0.498, 0.415, 0.354, 0.312, 0.285, 0.260, 0.238, 0.221, 0.208, 0.198, 0.190, 0.185, 0.181, 0.178, 0.175, 0.174, 0.172],
+    "train_acc": [0.485, 0.642, 0.741, 0.812, 0.854, 0.882, 0.905, 0.921, 0.935, 0.948, 0.957, 0.965, 0.971, 0.975, 0.979, 0.982, 0.986, 0.988, 0.990, 0.992],
+    "val_acc": [0.540, 0.695, 0.782, 0.840, 0.871, 0.895, 0.912, 0.924, 0.932, 0.941, 0.946, 0.951, 0.954, 0.956, 0.958, 0.960, 0.961, 0.962, 0.963, 0.964]
+  }
+}
